@@ -1,0 +1,2 @@
+# sameer
+islamic ai assistant
